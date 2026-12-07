@@ -1,0 +1,9 @@
+# Neutral env name on purpose: a personal env name is a de-anonymisation vector.
+name: flextagger
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11         # FILL: match your runtime
+  - pip
+  - pip:
+      - -r requirements.txt

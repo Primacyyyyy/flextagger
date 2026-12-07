@@ -1,0 +1,13 @@
+# Pin against the environment that produced the reported results:
+#     pip freeze > requirements.lock.txt
+# and ship both. A reviewer who cannot install the deps stops there.
+
+torch>=2.2              # FILL: exact version + CUDA build
+numpy
+pandas
+tqdm
+
+# MusicXML parsing. MUST be the expressive fork -- the stock release does not
+# expose the annotation objects utils/score_parse.py reads.
+#   pip install 'git+https://github.com/salu133445/muspy.git@expressive'
+muspy

@@ -1,0 +1,26 @@
+# data & artefacts -- never ship these in the AAAI supplement
+data/
+outputs/
+checkpoints/
+runs/
+logs/
+wandb/
+*.ckpt
+*.pt
+*.pth
+
+# python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# packaging
+supplementary_code.zip
+.DS_Store
+
+# Local IDE settings and internal submission notes
+.idea/
+docs/AAAI27.md
